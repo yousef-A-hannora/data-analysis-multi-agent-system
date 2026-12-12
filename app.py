@@ -70,7 +70,7 @@ if data_path:
     try:
         preview = load_dataset(str(data_path))
         with st.expander(f"Preview: {Path(data_path).name} — {preview.shape[0]} rows × {preview.shape[1]} columns"):
-            st.dataframe(preview.head(50), use_container_width=True)
+            st.dataframe(preview.head(50), width="stretch")
     except Exception as e:
         st.error(f"Could not read the file: {e}")
         data_path = None
