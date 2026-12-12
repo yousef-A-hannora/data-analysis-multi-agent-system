@@ -9,3 +9,4 @@ streamlit>=1.40
 python-dotenv>=1.0
 requests>=2.32
 pytest>=8.0
+ipykernel>=6.29
