@@ -22,6 +22,7 @@ START -> Profiler -> Orchestrator --route--> Analyst    --+
 
 [`tutorial.ipynb`](tutorial.ipynb) walks through the whole project step by step: architecture,
 the LLM layer, the code sandbox, shared state, each agent, the graph, a fake-LLM test drive and a live run.
+An Arabic version is in [`tutorial_ar.ipynb`](tutorial_ar.ipynb) (نسخة عربية من الدرس).
 
 ## Setup (Windows / PowerShell)
 
